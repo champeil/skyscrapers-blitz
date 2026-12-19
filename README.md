@@ -1,5 +1,7 @@
 # Skyscrapers Blitz — exact solver
 
+![Skyscrapers Blitz](docs/intro.png)
+
 A fast exact Skyscrapers solver in one Python file (standard library
 only), built following the make.fun brief "Skyscrapers Blitz: Fastest
 Python Solver" for reuse. It was built and verified locally; not
